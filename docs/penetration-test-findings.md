@@ -24,7 +24,7 @@ Unauthenticated null-session enumeration against SMB (`139/tcp`) and MSRPC (`rpc
 * **Discovered Infrastructure:**
   * **Domain Name:** `peytonlab.local`
   * **Default Gateway / Router:** `192.168.30.1`
-  * **DNS & DHCP Server:** `192.169.10.10` *(note: verify whether this reflects an intentional subnet or a typo for `192.168.10.10`)*
+  * **DNS & DHCP Server:** `192.168.10.10` 
 
 ---
 
